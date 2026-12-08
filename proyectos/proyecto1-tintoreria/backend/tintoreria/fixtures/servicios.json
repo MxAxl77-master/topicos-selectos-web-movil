@@ -1,0 +1,145 @@
+[
+  {
+    "model": "tintoreria.servicio",
+    "pk": 1,
+    "fields": {
+      "nombre": "Lavado y planchado de camisa",
+      "descripcion": "Camisas de algodón, lino o poliéster. Lavado a máquina a 30 °C y planchado a vapor.",
+      "programa": "lavado_agua",
+      "precio": 60,
+      "dias_entrega": 1
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 2,
+    "fields": {
+      "nombre": "Lavado de pantalón casual",
+      "descripcion": "Pantalones de algodón o poliéster sin forro. Incluye planchado con raya.",
+      "programa": "lavado_agua",
+      "precio": 70,
+      "dias_entrega": 1
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 3,
+    "fields": {
+      "nombre": "Lavado de prendas blancas",
+      "descripcion": "Blanqueado suave para algodón blanco con manchas de sudor.",
+      "programa": "lavado_agua",
+      "precio": 90,
+      "dias_entrega": 1
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 4,
+    "fields": {
+      "nombre": "Blusa o camisa de seda",
+      "descripcion": "Lavado a mano en agua fría con jabón neutro y secado en plano.",
+      "programa": "lavado_delicado",
+      "precio": 160,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 5,
+    "fields": {
+      "nombre": "Suéter de cachemira",
+      "descripcion": "Lavado a mano, secado en plano y cepillado para recuperar la suavidad.",
+      "programa": "lavado_delicado",
+      "precio": 220,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 6,
+    "fields": {
+      "nombre": "Vestido de lino",
+      "descripcion": "Lavado delicado y planchado a baja temperatura para evitar brillos.",
+      "programa": "lavado_delicado",
+      "precio": 180,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 7,
+    "fields": {
+      "nombre": "Traje de dos piezas",
+      "descripcion": "Limpieza en seco de saco y pantalón, planchado de forma y revisión de forro.",
+      "programa": "lavado_en_seco",
+      "precio": 250,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 8,
+    "fields": {
+      "nombre": "Abrigo de lana",
+      "descripcion": "Limpieza en seco, cepillado y planchado de forma. Ideal para lana y forros.",
+      "programa": "lavado_en_seco",
+      "precio": 320,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 9,
+    "fields": {
+      "nombre": "Desmanchado de grasa",
+      "descripcion": "Tratamiento con solvente para manchas de grasa en trajes y pantalones.",
+      "programa": "lavado_en_seco",
+      "precio": 120,
+      "dias_entrega": 2
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 10,
+    "fields": {
+      "nombre": "Vestido de novia",
+      "descripcion": "Limpieza artesanal, revisión de pedrería y encaje, empaque protector libre de ácido.",
+      "programa": "cuidado_artesanal",
+      "precio": 1800,
+      "dias_entrega": 6
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 11,
+    "fields": {
+      "nombre": "Chamarra de piel",
+      "descripcion": "Limpieza e hidratación de piel a mano con productos especiales.",
+      "programa": "cuidado_artesanal",
+      "precio": 650,
+      "dias_entrega": 5
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 12,
+    "fields": {
+      "nombre": "Prenda vintage o de colección",
+      "descripcion": "Prendas de 25 años o más. Revisión de fibras, limpieza a mano y restauración ligera.",
+      "programa": "cuidado_artesanal",
+      "precio": 900,
+      "dias_entrega": 6
+    }
+  },
+  {
+    "model": "tintoreria.servicio",
+    "pk": 13,
+    "fields": {
+      "nombre": "Vestido de noche con pedrería",
+      "descripcion": "Desmanchado a mano y limpieza pieza por pieza sin dañar lentejuela ni pedrería.",
+      "programa": "cuidado_artesanal",
+      "precio": 750,
+      "dias_entrega": 5
+    }
+  }
+]

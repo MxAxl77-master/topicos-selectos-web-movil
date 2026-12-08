@@ -1,0 +1,52 @@
+Prendas: 6000
+Exactitud con datos de prueba: 86.6%
+
+                   precision    recall  f1-score   support
+
+cuidado_artesanal      0.912     0.846     0.878       208
+      lavado_agua      0.871     0.951     0.909       432
+  lavado_delicado      0.910     0.686     0.782       207
+   lavado_en_seco      0.818     0.878     0.847       353
+
+         accuracy                          0.866      1200
+        macro avg      0.878     0.840     0.854      1200
+     weighted avg      0.869     0.866     0.864      1200
+
+Matriz de confusión (filas: real, columnas: predicción):
+                   cuidado_artesanal  lavado_agua  lavado_delicado  lavado_en_seco
+cuidado_artesanal                176           10               10              12
+lavado_agua                        1          411                0              20
+lavado_delicado                    4           24              142              37
+lavado_en_seco                    12           27                4             310
+
+Primeros niveles del árbol:
+|--- tiene_forro <= 0.50
+|   |--- tela_seda <= 0.50
+|   |   |--- tela_piel <= 0.50
+|   |   |   |--- tela_lana <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- tela_lana >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- tela_piel >  0.50
+|   |   |   |--- class: cuidado_artesanal
+|   |--- tela_seda >  0.50
+|   |   |--- tipo_prenda_vestido_novia <= 0.50
+|   |   |   |--- tipo_mancha_grasa <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- tipo_mancha_grasa >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- tipo_prenda_vestido_novia >  0.50
+|   |   |   |--- class: cuidado_artesanal
+|--- tiene_forro >  0.50
+|   |--- tipo_prenda_vestido_novia <= 0.50
+|   |   |--- tela_piel <= 0.50
+|   |   |   |--- tiene_adornos <= 0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- tiene_adornos >  0.50
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- tela_piel >  0.50
+|   |   |   |--- class: cuidado_artesanal
+|   |--- tipo_prenda_vestido_novia >  0.50
+|   |   |--- class: cuidado_artesanal
+
+Modelo guardado en /home/axelyzamf/topicos-selectos-web-movil/proyectos/proyecto1-tintoreria/backend/tintoreria/modelo/modelo_cuidado.joblib
