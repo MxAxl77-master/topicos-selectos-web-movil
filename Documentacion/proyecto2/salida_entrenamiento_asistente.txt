@@ -1,0 +1,40 @@
+Frases: 330
+intencion
+saludo                    55
+buscar_servicio           55
+rastreo_folio             55
+explicar_recomendacion    55
+pedir_recomendacion       55
+no_se                     55
+
+Exactitud con frases de prueba: 0.843
+                        precision    recall  f1-score   support
+
+       buscar_servicio       0.85      0.85      0.85        13
+explicar_recomendacion       0.78      1.00      0.88        14
+                 no_se       0.82      0.64      0.72        14
+   pedir_recomendacion       0.76      0.93      0.84        14
+         rastreo_folio       0.91      0.71      0.80        14
+                saludo       1.00      0.93      0.96        14
+
+              accuracy                           0.84        83
+             macro avg       0.85      0.84      0.84        83
+          weighted avg       0.85      0.84      0.84        83
+
+Matriz de confusión (filas: real, columnas: predicción):
+                        buscar_servicio  explicar_recomendacion  no_se  pedir_recomendacion  rastreo_folio  saludo
+buscar_servicio                      11                       0      1                    1              0       0
+explicar_recomendacion                0                      14      0                    0              0       0
+no_se                                 2                       0      9                    3              0       0
+pedir_recomendacion                   0                       0      0                   13              1       0
+rastreo_folio                         0                       4      0                    0             10       0
+saludo                                0                       0      1                    0              0      13
+
+'hola'                                                  → saludo
+'donde esta mi pedido F89AAE51'                         → rastreo_folio
+'por que a mi folio F89AAE51 le toco ese lavado'        → explicar_recomendacion
+'que lavado le conviene a mi saco de cachemira'         → pedir_recomendacion
+'cuanto cuesta el lavado de un traje'                   → buscar_servicio
+'receta de tacos'                                       → no_se
+
+Guardado en /home/axelyzamf/topicos-selectos-web-movil/proyectos/proyecto2-tintoreria/backend/tintoreria/modelo/modelo_asistente.joblib

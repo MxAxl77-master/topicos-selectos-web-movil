@@ -1,0 +1,331 @@
+texto,intencion
+hola,saludo
+hola buenas,saludo
+buenas tardes,saludo
+buenos días,saludo
+buenas noches,saludo
+hey,saludo
+qué tal,saludo
+que onda,saludo
+hola qué tal,saludo
+saludos,saludo
+hola buen día,saludo
+buen dia,saludo
+holi,saludo
+hola me pueden ayudar,saludo
+hola necesito ayuda,saludo
+hola hay alguien,saludo
+buenas tardes tintorería,saludo
+hola cómo están,saludo
+hola qué tal todo,saludo
+buenas,saludo
+hola asistente,saludo
+hola bot,saludo
+qué onda cómo estás,saludo
+hola una consulta,saludo
+buenas noches me ayudas,saludo
+hola que tal buenas tardes,saludo
+buen día cómo le va,saludo
+hello,saludo
+hola de nuevo,saludo
+hola soy cliente,saludo
+qué servicios tienen,buscar_servicio
+que servicios ofrecen,buscar_servicio
+cuánto cuesta lavar un traje,buscar_servicio
+cuanto cobran por un vestido de novia,buscar_servicio
+precio del lavado de camisa,buscar_servicio
+tienen limpieza de chamarras de piel,buscar_servicio
+lavan suéteres de cachemira,buscar_servicio
+cuánto sale limpiar un abrigo de lana,buscar_servicio
+qué precios manejan,buscar_servicio
+me pasas el catálogo,buscar_servicio
+quiero ver la lista de servicios,buscar_servicio
+tienen desmanchado de grasa,buscar_servicio
+cuánto tardan en entregar un traje,buscar_servicio
+hacen limpieza de vestidos con pedrería,buscar_servicio
+lavan prendas blancas,buscar_servicio
+cuanto cuesta el planchado de camisas,buscar_servicio
+qué servicios hay para seda,buscar_servicio
+manejan cuidado de prendas vintage,buscar_servicio
+cuánto cobran por lavar un pantalón,buscar_servicio
+tienen servicio para vestidos de lino,buscar_servicio
+qué ofrecen para trajes,buscar_servicio
+cuál es el precio del lavado en seco,buscar_servicio
+cuantos días tardan con una chamarra,buscar_servicio
+muéstrame los servicios de la tintorería,buscar_servicio
+qué tan caro es el cuidado artesanal,buscar_servicio
+tienen algo para blusas de seda,buscar_servicio
+lista de precios por favor,buscar_servicio
+cuánto me cuesta limpiar un vestido de noche,buscar_servicio
+qué limpian ustedes,buscar_servicio
+hacen lavado de abrigos,buscar_servicio
+dónde está mi pedido 4FE3D0BB,rastreo_folio
+ya está listo mi pedido F89AAE51,rastreo_folio
+rastrear folio A1B2C3D4,rastreo_folio
+cómo va mi prenda E9AD31A7,rastreo_folio
+quiero ver mi pedido,rastreo_folio
+estado del folio C15BB09E,rastreo_folio
+ya puedo pasar por mi traje,rastreo_folio
+mi folio es 7D3E9A10 ya está,rastreo_folio
+seguimiento de mi orden,rastreo_folio
+consultar pedido 0A9F33C2,rastreo_folio
+cuándo me entregan mi vestido folio 5B6C7D8E,rastreo_folio
+ya quedó mi abrigo,rastreo_folio
+en qué estado está mi orden 9F8E7D6C,rastreo_folio
+quiero saber de mi pedido,rastreo_folio
+dónde quedó mi ropa,rastreo_folio
+revisa mi folio 12AB34CD,rastreo_folio
+mi pedido ya está terminado,rastreo_folio
+ya lavaron mi chamarra 3C4D5E6F,rastreo_folio
+cuánto falta para mi pedido,rastreo_folio
+seguimiento folio B7C8D9E0,rastreo_folio
+quiero rastrear mi prenda,rastreo_folio
+ya está mi traje de lana 8E9F0A1B,rastreo_folio
+me dices cómo va el folio D4E5F6A7,rastreo_folio
+ya puedo recoger mi pedido,rastreo_folio
+estatus de mi pedido 6A7B8C9D,rastreo_folio
+el pedido 2F3A4B5C sigue en proceso,rastreo_folio
+mi orden ya salió,rastreo_folio
+tengo el folio 0F1E2D3C dónde está,rastreo_folio
+avance de mi pedido,rastreo_folio
+cuándo estará lista mi ropa folio AB12CD34,rastreo_folio
+por qué a mi pedido F89AAE51 le tocó lavado delicado,explicar_recomendacion
+por qué me recomendaron lavado en seco,explicar_recomendacion
+explícame la recomendación del folio 4FE3D0BB,explicar_recomendacion
+por qué no lavaron mi abrigo en agua E9AD31A7,explicar_recomendacion
+por qué salió cuidado artesanal,explicar_recomendacion
+qué regla se aplicó a mi pedido C15BB09E,explicar_recomendacion
+por qué el sistema cambió el programa,explicar_recomendacion
+motivo de la recomendación de mi folio 7D3E9A10,explicar_recomendacion
+por qué me corrigieron la sugerencia,explicar_recomendacion
+explica por qué a mi traje le tocó lavado en seco,explicar_recomendacion
+por qué mi prenda no va a lavado en agua,explicar_recomendacion
+qué tan seguro estaba el modelo con mi pedido 12AB34CD,explicar_recomendacion
+por qué el modelo eligió ese programa,explicar_recomendacion
+justifica la recomendación de mi folio 0A9F33C2,explicar_recomendacion
+cuál fue el motivo del programa de mi orden,explicar_recomendacion
+por qué me salió lavado delicado en el pedido 5B6C7D8E,explicar_recomendacion
+por qué descartaron el lavado en agua,explicar_recomendacion
+explícame por qué mi vestido va a cuidado artesanal,explicar_recomendacion
+qué confianza tuvo la recomendación del folio 9F8E7D6C,explicar_recomendacion
+por qué las reglas cambiaron mi programa B7C8D9E0,explicar_recomendacion
+no entiendo por qué me tocó ese lavado,explicar_recomendacion
+cómo decidieron el programa de mi pedido 3C4D5E6F,explicar_recomendacion
+razón de la recomendación del folio D4E5F6A7,explicar_recomendacion
+por qué no le tocó lavado en seco a mi pedido,explicar_recomendacion
+por qué me pusieron cuidado artesanal en el folio 8E9F0A1B,explicar_recomendacion
+explica el ranking de mi pedido 6A7B8C9D,explicar_recomendacion
+por qué fue corregido mi pedido 2F3A4B5C,explicar_recomendacion
+de dónde salió la recomendación de mi orden 0F1E2D3C,explicar_recomendacion
+por qué el árbol prefería lavado en agua,explicar_recomendacion
+explícame el resultado de mi folio AB12CD34,explicar_recomendacion
+qué programa le conviene a mi vestido de seda,pedir_recomendacion
+cómo debo lavar un abrigo de cachemira,pedir_recomendacion
+recomiéndame un programa para mi traje,pedir_recomendacion
+qué lavado necesita una chamarra de piel,pedir_recomendacion
+mi camisa tiene mancha de vino qué hago,pedir_recomendacion
+qué cuidado le doy a un vestido de novia,pedir_recomendacion
+se puede lavar en agua un suéter de lana,pedir_recomendacion
+qué programa me recomiendas para una blusa con pedrería,pedir_recomendacion
+mi vestido es antiguo cómo lo lavan,pedir_recomendacion
+qué me conviene para un pantalón con grasa,pedir_recomendacion
+quiero una recomendación para mi prenda,pedir_recomendacion
+qué programa de cuidado me sugieres,pedir_recomendacion
+cómo se limpia una prenda de lino,pedir_recomendacion
+mi abrigo tiene forro qué lavado lleva,pedir_recomendacion
+lavado en seco o lavado delicado para seda,pedir_recomendacion
+qué tratamiento necesita mi traje con mancha de tinta,pedir_recomendacion
+ayúdame a elegir el programa para mi ropa,pedir_recomendacion
+mi prenda es muy cara cómo la cuidan,pedir_recomendacion
+qué lavado le toca a una camisa blanca de algodón,pedir_recomendacion
+puedo meter mi chamarra a la lavadora,pedir_recomendacion
+qué programa usarían con un vestido de noche,pedir_recomendacion
+sugiéreme cómo lavar mi saco de lana,pedir_recomendacion
+qué cuidado necesita una prenda vintage,pedir_recomendacion
+mi vestido tiene encaje cómo lo lavo,pedir_recomendacion
+quiero saber qué lavado le conviene a mi prenda,pedir_recomendacion
+recomiéndame cómo limpiar un abrigo,pedir_recomendacion
+qué programa sería mejor para mi pantalón de poliéster,pedir_recomendacion
+cómo cuidan una camisa de seda con sudor,pedir_recomendacion
+decide qué lavado lleva mi vestido,pedir_recomendacion
+qué me recomiendas para una mancha de grasa en lana,pedir_recomendacion
+cuál es el clima en marte,no_se
+receta de pastel de chocolate,no_se
+quién ganó el partido,no_se
+cuéntame un chiste,no_se
+cómo se programa en python,no_se
+cuál es la capital de francia,no_se
+qué hora es en japón,no_se
+recomiéndame una película,no_se
+cómo arreglo mi computadora,no_se
+dónde venden pizza,no_se
+cuánto es dos más dos,no_se
+quién es el presidente,no_se
+cómo hago tacos al pastor,no_se
+qué opinas del futbol,no_se
+me ayudas con mi tarea de matemáticas,no_se
+cuál es tu color favorito,no_se
+qué canción me recomiendas,no_se
+cómo cambio una llanta,no_se
+venden celulares,no_se
+cuál es el mejor videojuego,no_se
+cómo está el tráfico hoy,no_se
+traduce hello al español,no_se
+quiero comprar un boleto de avión,no_se
+qué es la fotosíntesis,no_se
+asdfgh,no_se
+cómo invierto en la bolsa,no_se
+dame un poema,no_se
+dónde queda el estadio,no_se
+cuántos años tiene la luna,no_se
+qué día es mañana,no_se
+buenas tardes quisiera información,saludo
+hola qué tal buenos días,saludo
+hola amigo,saludo
+buen día tintorería fina,saludo
+holaaa,saludo
+hola buenas noches,saludo
+saludos cordiales,saludo
+buenas buenas,saludo
+hola me atiende alguien,saludo
+qué tal buenas tardes,saludo
+hola quisiera preguntar algo,saludo
+hey hola,saludo
+hola qué hay,saludo
+muy buenos días,saludo
+hola bonito día,saludo
+buenas tardes cómo están,saludo
+hola soy nuevo,saludo
+hola otra vez,saludo
+qué onda buenas,saludo
+hola señorita,saludo
+buen día me podrían atender,saludo
+hola hola,saludo
+buenas noches tintorería,saludo
+hola que tal estas,saludo
+saludos buen día,saludo
+cuál es el servicio más barato,buscar_servicio
+tienen servicio de planchado,buscar_servicio
+qué incluye el lavado de traje,buscar_servicio
+cuánto cuesta la limpieza de un vestido de novia,buscar_servicio
+precio de limpiar una chamarra de piel,buscar_servicio
+qué servicios tienen para lana,buscar_servicio
+cuánto cobran por una camisa,buscar_servicio
+manejan servicio de desmanchado,buscar_servicio
+qué servicios de lavado delicado tienen,buscar_servicio
+tienen catálogo de precios,buscar_servicio
+cuánto cuesta el servicio de prendas blancas,buscar_servicio
+en cuántos días entregan un abrigo,buscar_servicio
+cuál es el precio del cuidado artesanal,buscar_servicio
+ofrecen limpieza de suéteres,buscar_servicio
+cuánto vale lavar un saco,buscar_servicio
+qué servicio tienen para piel,buscar_servicio
+tienen precios para trajes de dos piezas,buscar_servicio
+cuánto cuesta un desmanchado,buscar_servicio
+qué servicios manejan para vestidos,buscar_servicio
+quiero conocer sus servicios,buscar_servicio
+tienen servicio de restauración de ropa antigua,buscar_servicio
+cuánto me cobran por un pantalón de vestir,buscar_servicio
+qué cuesta lavar una blusa,buscar_servicio
+servicios y precios,buscar_servicio
+tienen lavado para vestidos de noche,buscar_servicio
+ya está mi pedido,rastreo_folio
+consulta del folio 1A2B3C4D,rastreo_folio
+quiero saber si ya está lista mi prenda 9A8B7C6D,rastreo_folio
+en qué va mi pedido 5E4D3C2B,rastreo_folio
+mi ropa ya está lista,rastreo_folio
+ya terminaron mi pedido FA12BC34,rastreo_folio
+cuándo recojo mi pedido,rastreo_folio
+estado de mi orden 77AA88BB,rastreo_folio
+checa mi folio 3E3E4F4F,rastreo_folio
+mi vestido ya está listo,rastreo_folio
+mi pedido sigue en la tintorería,rastreo_folio
+ya me pueden entregar mi orden 0B0C0D0E,rastreo_folio
+rastreo de pedido,rastreo_folio
+seguimiento del folio 4D5E6F70,rastreo_folio
+cómo va mi orden,rastreo_folio
+quiero ver el estado de mi pedido 1F2E3D4C,rastreo_folio
+ya lavaron mi traje,rastreo_folio
+mi pedido 8C9D0E1F en qué estado está,rastreo_folio
+busca mi pedido 2A2B2C2D,rastreo_folio
+cuándo queda lista mi prenda,rastreo_folio
+ya puedo ir por mi ropa folio 6E7F8A9B,rastreo_folio
+mi orden ya está terminada,rastreo_folio
+consultar estado folio 3A4B5C6D,rastreo_folio
+dónde está mi prenda,rastreo_folio
+quiero saber cómo va mi folio,rastreo_folio
+por qué me asignaron ese programa al folio 1A2B3C4D,explicar_recomendacion
+explícame por qué mi pedido 9A8B7C6D fue corregido,explicar_recomendacion
+por qué no me dieron lavado en agua,explicar_recomendacion
+qué motivo tuvo el sistema para mi pedido,explicar_recomendacion
+por qué el modelo cambió de opinión,explicar_recomendacion
+por qué mi pedido 5E4D3C2B tiene cuidado artesanal,explicar_recomendacion
+explica la regla que se aplicó,explicar_recomendacion
+por qué decidieron lavado delicado para mi folio FA12BC34,explicar_recomendacion
+por qué me salió ese programa,explicar_recomendacion
+qué tan confiable fue la recomendación de mi pedido,explicar_recomendacion
+por qué el sistema descartó una opción,explicar_recomendacion
+quiero entender la recomendación de mi orden 77AA88BB,explicar_recomendacion
+por qué le tocó lavado en seco a mi pedido 3E3E4F4F,explicar_recomendacion
+explícame el motivo del folio 0B0C0D0E,explicar_recomendacion
+por qué mi recomendación dice corregido,explicar_recomendacion
+por qué cambiaron lo que sugirió el modelo,explicar_recomendacion
+justifica el programa de mi pedido 4D5E6F70,explicar_recomendacion
+por qué no salió el programa más probable,explicar_recomendacion
+cuál regla corrigió mi pedido 1F2E3D4C,explicar_recomendacion
+por qué mi prenda tiene ese programa,explicar_recomendacion
+explícame la decisión de mi folio 8C9D0E1F,explicar_recomendacion
+por qué fue ese lavado y no otro,explicar_recomendacion
+por qué se descartó el lavado en seco en mi orden 2A2B2C2D,explicar_recomendacion
+cómo se decidió mi programa,explicar_recomendacion
+por qué el árbol eligió eso para mi pedido 6E7F8A9B,explicar_recomendacion
+qué programa necesita mi saco,pedir_recomendacion
+cómo lavo mi vestido de seda,pedir_recomendacion
+qué lavado lleva una prenda con lentejuela,pedir_recomendacion
+mi chamarra de piel está sucia qué programa uso,pedir_recomendacion
+qué me sugieres para un traje con forro,pedir_recomendacion
+qué programa conviene para un vestido de novia antiguo,pedir_recomendacion
+cómo deben limpiar mi blusa de seda,pedir_recomendacion
+qué lavado es mejor para mi suéter,pedir_recomendacion
+recomiéndame el cuidado para mi abrigo de lana,pedir_recomendacion
+qué programa aplica a una prenda con mancha de tinta,pedir_recomendacion
+necesito saber cómo lavar mi ropa delicada,pedir_recomendacion
+qué cuidado lleva una camisa de lino,pedir_recomendacion
+mi pantalón tiene sudor qué lavado le toca,pedir_recomendacion
+puedo lavar en agua una prenda de seda,pedir_recomendacion
+qué programa usarían para un vestido de 30 años,pedir_recomendacion
+qué lavado necesita una prenda de cachemira,pedir_recomendacion
+mi saco tiene grasa cómo lo limpian,pedir_recomendacion
+qué programa le pondrían a mi chamarra,pedir_recomendacion
+quiero que me recomienden un lavado,pedir_recomendacion
+qué tipo de lavado necesito para mi traje,pedir_recomendacion
+cómo cuidar un vestido con encaje,pedir_recomendacion
+qué recomiendan para un abrigo caro,pedir_recomendacion
+mi camisa de poliéster qué programa lleva,pedir_recomendacion
+qué lavado aplicarían a mi pantalón de lana,pedir_recomendacion
+qué programa es el adecuado para mi prenda,pedir_recomendacion
+cómo se juega ajedrez,no_se
+qué es un agujero negro,no_se
+quién escribió don quijote,no_se
+dónde compro zapatos,no_se
+cómo hago un pastel,no_se
+cuál es el río más largo,no_se
+cómo aprendo a nadar,no_se
+qué significa la palabra efímero,no_se
+recomiéndame un restaurante,no_se
+cómo funciona internet,no_se
+cuánto cuesta un coche,no_se
+dónde está el museo,no_se
+qué tiempo hace hoy,no_se
+cómo bajo de peso,no_se
+quién inventó el teléfono,no_se
+cuál es la mejor música,no_se
+cómo hago una página web,no_se
+qué libros me recomiendas,no_se
+cómo cocino arroz,no_se
+cuál es el planeta más grande,no_se
+dónde puedo estudiar inglés,no_se
+cómo saco mi pasaporte,no_se
+qué pasó en las noticias,no_se
+cuánto mide la torre eiffel,no_se
+cómo se cuida un perro,no_se
